@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Tipo de aplicación: ejecutable de consola -->
+    <OutputType>Exe</OutputType>
+    <!-- Versión del framework .NET que se usará -->
+    <TargetFramework>net8.0</TargetFramework>
+    <!-- Habilita las últimas funciones del lenguaje C# -->
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>
